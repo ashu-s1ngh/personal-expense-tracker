@@ -19,7 +19,7 @@ To run this project locally, follow these steps:
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/ashu-s1ngh/personal-expense-tracker.git](https://github.com/ashu-s1ngh/personal-expense-tracker.git)
+    git clone https://github.com/ashu-s1ngh/personal-expense-tracker.git
     cd ai-expense-tracker
     ```
 
